@@ -130,6 +130,8 @@ Awesome Tools 为软件开发者们整理众多操作系统下实用的工具和
 - [Color Leap](https://colorleap.app/home) - 读取历史照片颜色
 - [Give Me Colors](https://observablehq.com/@makio135/give-me-colors) - Give Me Colors / Lionel Radisson / Observable
 
+- [ToHD](https://tohd.video/) - 免费浏览器端 AI 视频超分与降噪工具（基于 WebGPU 本地运行 Real-ESRGAN，无需上传即可转 1080p/4K）。
+
 #### Development & Debugging Tools
 - [地图选择器](https://datav.aliyun.com/tools/atlas/index.html) - 下载中国省、市、县的 [GeoJSON](https://geojson.org/) 地理数据
 - [echarts-maps](https://github.com/echarts-maps) - 非 Apache ECharts 官方项目，独立维护的 echart 地图数据
