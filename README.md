@@ -65,6 +65,7 @@ Awesome Tools 为软件开发者们整理众多操作系统下实用的工具和
 - [Rectangle](https://rectangleapp.com/) - 免费开源的分屏软件
 - [alt-tab](https://alt-tab-macos.netlify.app/) - 使用 windows 系统 alt+tab 的方式切换 macOS 屏幕
 - [balenaEtcher](https://www.balena.io/etcher/) - Flash OS images to SD cards & USB drives, safely and easily.
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### Android
 
